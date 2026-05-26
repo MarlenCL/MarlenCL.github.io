@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Pista Cero</title>
+<meta name="description" content="Política de privacidad de la app Pista Cero. No recopilamos datos personales y todo se guarda en tu dispositivo.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://marlencl.github.io/privacy/">
+<style>
+  :root {
+    --bg: #0f1117;
+    --surface: #1a1d27;
+    --text: #e9ecf1;
+    --muted: #a8b0c0;
+    --accent: #ffb454;
+    --border: #2a2e3a;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #fafaf7;
+      --surface: #ffffff;
+      --text: #1a1d27;
+      --muted: #56607a;
+      --accent: #c46a00;
+      --border: #e4e4dc;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1.25rem;
+    margin-bottom: 2rem;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .brand-dot {
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--accent);
+    display: inline-block;
+  }
+  h1 {
+    font-size: clamp(1.6rem, 4vw, 2.1rem);
+    margin: 1rem 0 0.25rem;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin: 2rem 0 0.5rem;
+    letter-spacing: -0.005em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .lang-switch {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+  }
+  .lang-switch a {
+    color: var(--muted);
+    text-decoration: none;
+    padding: 0.25rem 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+  }
+  .lang-switch a.active {
+    color: var(--text);
+    border-color: var(--accent);
+  }
+  section { margin-bottom: 0.5rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.25rem 0; }
+  a { color: var(--accent); }
+  code {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="/"><span class="brand-dot"></span> Pista Cero</a>
+    <h1 id="title-es">Política de privacidad</h1>
+    <h1 id="title-en" class="hidden">Privacy Policy</h1>
+    <p class="meta" id="meta-es">Última actualización: 25 de mayo de 2026</p>
+    <p class="meta hidden" id="meta-en">Last updated: May 25, 2026</p>
+    <div class="lang-switch" role="tablist" aria-label="Idioma">
+      <a href="#" id="btn-es" class="active" role="tab" aria-selected="true">Español</a>
+      <a href="#" id="btn-en" role="tab" aria-selected="false">English</a>
+    </div>
+  </header>
+
+  <article id="content-es">
+    <p>
+      Pista Cero (la “app”), publicada por Pista Cero Games, está diseñada para
+      respetar al máximo tu privacidad. Esta política explica qué datos maneja
+      la app y cómo lo hace.
+    </p>
+
+    <div class="card">
+      <strong>Resumen rápido</strong>
+      <ul>
+        <li>La app <strong>no recopila datos personales</strong>.</li>
+        <li>La app <strong>no envía información</strong> a ningún servidor externo.</li>
+        <li>La app <strong>no contiene anuncios ni rastreadores</strong> de terceros.</li>
+        <li>Todos los datos generados por tu uso se guardan <strong>únicamente en tu dispositivo</strong>.</li>
+      </ul>
+    </div>
+
+    <h2>Datos que se almacenan en el dispositivo</h2>
+    <p>
+      Para funcionar, la app guarda en el almacenamiento interno de tu teléfono
+      (usando <code>DataStore</code> y archivos privados de la aplicación):
+    </p>
+    <ul>
+      <li>Tus preferencias de juego (modo seleccionado, dificultad, tema visual, duración del temporizador, vibración, mantener pantalla activa).</li>
+      <li>Estadísticas locales de uso (rondas jugadas, cartas vistas, aciertos, pases, mejor puntuación, mazos seleccionados, cartas marcadas como favoritas u ocultas).</li>
+      <li>Los mazos personalizados que crees, importes o edites.</li>
+    </ul>
+    <p>
+      Estos datos <strong>nunca salen del dispositivo</strong>, salvo en dos
+      casos en los que <strong>tú activas explícitamente</strong> la acción:
+    </p>
+    <ol>
+      <li><strong>Exportar mazos</strong>: si pulsas “Exportar”, la app escribe un archivo JSON en la ubicación que tú elijas mediante el selector de archivos del sistema. La app no tiene control sobre lo que ocurra con ese archivo después.</li>
+      <li><strong>Importar mazos</strong>: si pulsas “Importar”, la app lee un archivo JSON desde la ubicación que tú indiques en el selector de archivos del sistema.</li>
+    </ol>
+
+    <h2>Permisos</h2>
+    <p>
+      La app <strong>no solicita permisos sensibles</strong>. No accede a tu
+      ubicación, contactos, micrófono, cámara, ni a tu identidad o cuentas.
+    </p>
+    <p>Usa únicamente APIs estándar que no requieren permisos explícitos:</p>
+    <ul>
+      <li>Vibración ligera del sistema (haptic feedback de Compose).</li>
+      <li>Posibilidad de mantener la pantalla activa durante una ronda.</li>
+      <li>Lector de archivos del sistema cuando tú eliges importar o exportar mazos.</li>
+    </ul>
+
+    <h2>Copia de seguridad</h2>
+    <p>
+      La app permite la copia de seguridad estándar de Android (Google Drive y
+      transferencia entre dispositivos). En esta copia se incluyen tus
+      preferencias y mazos personalizados para que puedas restaurarlos al
+      cambiar de móvil. Google gestiona esa copia según su propia política de
+      privacidad.
+    </p>
+    <p>
+      Si no quieres que tus datos se incluyan en la copia, puedes desactivar la
+      copia de seguridad de la app desde los ajustes de Android.
+    </p>
+
+    <h2>Menores</h2>
+    <p>
+      La app está dirigida al público general y no contiene contenido específico
+      para menores ni recopila datos de menores. Recomendamos supervisión adulta
+      para usuarios menores de edad, como con cualquier app de juegos.
+    </p>
+
+    <h2>Cambios en esta política</h2>
+    <p>
+      Si actualizamos esta política, publicaremos la nueva versión en este mismo
+      documento e indicaremos la fecha en la cabecera.
+    </p>
+
+    <h2>Contacto</h2>
+    <p>
+      Para cualquier pregunta o solicitud sobre privacidad puedes escribir a:
+      <br>
+      <a href="mailto:pistacero.soporte@gmail.com">pistacero.soporte@gmail.com</a>
+    </p>
+  </article>
+
+  <article id="content-en" class="hidden">
+    <p>
+      Pista Cero (the “app”), published by Pista Cero Games, is designed to
+      respect your privacy as much as possible. This policy explains what data
+      the app handles and how.
+    </p>
+
+    <div class="card">
+      <strong>Quick summary</strong>
+      <ul>
+        <li>The app <strong>does not collect personal data</strong>.</li>
+        <li>The app <strong>does not send information</strong> to any external server.</li>
+        <li>The app <strong>contains no ads or third-party trackers</strong>.</li>
+        <li>All data generated by your use is stored <strong>only on your device</strong>.</li>
+      </ul>
+    </div>
+
+    <h2>Data stored on your device</h2>
+    <p>
+      To work, the app stores the following in your phone's internal storage
+      (using <code>DataStore</code> and app-private files):
+    </p>
+    <ul>
+      <li>Your game preferences (selected mode, difficulty, visual theme, timer duration, vibration, keep screen on).</li>
+      <li>Local usage statistics (rounds played, cards seen, correct answers, passes, best score, selected decks, cards marked as favorites or hidden).</li>
+      <li>Custom decks you create, import or edit.</li>
+    </ul>
+    <p>
+      This data <strong>never leaves the device</strong>, except in two cases
+      that <strong>you explicitly trigger</strong>:
+    </p>
+    <ol>
+      <li><strong>Export decks</strong>: if you tap “Export”, the app writes a JSON file to the location you choose via the system file picker. The app has no control over what happens to that file afterwards.</li>
+      <li><strong>Import decks</strong>: if you tap “Import”, the app reads a JSON file from the location you choose in the system file picker.</li>
+    </ol>
+
+    <h2>Permissions</h2>
+    <p>
+      The app <strong>does not request sensitive permissions</strong>. It does
+      not access your location, contacts, microphone, camera, or your identity
+      or accounts.
+    </p>
+    <p>It only uses standard APIs that do not require explicit permissions:</p>
+    <ul>
+      <li>Light system vibration (Compose haptic feedback).</li>
+      <li>Option to keep the screen on during a round.</li>
+      <li>System file picker when you choose to import or export decks.</li>
+    </ul>
+
+    <h2>Backup</h2>
+    <p>
+      The app supports Android's standard backup (Google Drive and
+      device-to-device transfer). This backup includes your preferences and
+      custom decks so you can restore them when changing phones. Google manages
+      that backup according to its own privacy policy.
+    </p>
+    <p>
+      If you don't want your data included in the backup, you can disable the
+      app's backup from your Android settings.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      The app is aimed at a general audience and does not contain content
+      specifically for children, nor does it collect data from children. We
+      recommend adult supervision for underage users, as with any game app.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If we update this policy, we will publish the new version in this same
+      document and indicate the date in the header.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      For any privacy questions or requests, you can write to:
+      <br>
+      <a href="mailto:pistacero.soporte@gmail.com">pistacero.soporte@gmail.com</a>
+    </p>
+  </article>
+
+  <footer>
+    &copy; 2026 Pista Cero Games
+  </footer>
+</main>
+
+<script>
+  (function () {
+    var btnEs = document.getElementById('btn-es');
+    var btnEn = document.getElementById('btn-en');
+    var ids = ['title', 'meta', 'content'];
+    function show(lang) {
+      var other = lang === 'es' ? 'en' : 'es';
+      ids.forEach(function (k) {
+        document.getElementById(k + '-' + lang).classList.remove('hidden');
+        document.getElementById(k + '-' + other).classList.add('hidden');
+      });
+      document.documentElement.lang = lang;
+      btnEs.classList.toggle('active', lang === 'es');
+      btnEn.classList.toggle('active', lang === 'en');
+      btnEs.setAttribute('aria-selected', lang === 'es');
+      btnEn.setAttribute('aria-selected', lang === 'en');
+      try { localStorage.setItem('pistacero.lang', lang); } catch (e) {}
+    }
+    btnEs.addEventListener('click', function (e) { e.preventDefault(); show('es'); });
+    btnEn.addEventListener('click', function (e) { e.preventDefault(); show('en'); });
+    var saved;
+    try { saved = localStorage.getItem('pistacero.lang'); } catch (e) {}
+    var initial = saved || ((navigator.language || 'es').toLowerCase().startsWith('en') ? 'en' : 'es');
+    show(initial);
+  })();
+</script>
+</body>
+</html>
